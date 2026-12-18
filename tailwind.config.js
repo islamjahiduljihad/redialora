@@ -1,26 +1,27 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: ['./App.{js,jsx,ts,tsx}', './src/**/*.{js,jsx,ts,tsx}'],
+  presets: [require('nativewind/preset')],
   theme: {
     extend: {
       colors: {
         bg: {
-          base: '#0E1015', // Main Obsidian background
-          surface: '#161922', // Card surface
-          elevated: '#1E222D', // Inner pill / input surface
-          hover: '#262B38', // Pressed / active surface
+          base: '#0E1015',
+          surface: '#161922',
+          elevated: '#1E222D',
+          hover: '#262B38',
         },
         fg: {
-          primary: '#ECEFF4', // Soft off-white (low harshness)
-          secondary: '#949AB1', // Muted label text
-          muted: '#5E6478', // Subtle icon / placeholder
+          primary: '#ECEFF4',
+          secondary: '#949AB1',
+          muted: '#5E6478',
         },
         accent: {
-          DEFAULT: '#8B9DFF', // Seal-style soft periwinkle blue
-          container: '#232946', // Soft tonal accent background
-          emerald: '#6EE7B7', // Soft mint for active call
-          danger: '#FDA4AF', // Soft rose for hang-up / stop
-          dangerBg: '#311B24', // Tonal rose container
+          DEFAULT: '#8B9DFF',
+          container: '#232946',
+          emerald: '#6EE7B7',
+          danger: '#FDA4AF',
+          dangerBg: '#311B24',
         },
         border: {
           subtle: '#222634',

@@ -1,3 +1,4 @@
+/* eslint-disable react-native/no-inline-styles */
 import React from 'react';
 import {
   View,
@@ -155,9 +156,9 @@ export default function SettingsScreen() {
           </TouchableOpacity>
         </GlassCard>
 
-        {/* Group 3: Open Source Card */}
+        {/* Group 3: Developer Card */}
         <Text className="text-fg-muted text-xs font-bold uppercase tracking-wider mb-2 ml-1">
-          Open Source
+          Developer
         </Text>
         <GlassCard className="p-4 flex-row items-center justify-between">
           <View className="flex-row items-center">
@@ -166,22 +167,18 @@ export default function SettingsScreen() {
             </View>
             <View className="ml-3">
               <Text className="text-fg-primary text-sm font-bold">
-                Redialora • v1.0
+                Jahidul Islam Jihad
               </Text>
-              <Text className="text-fg-secondary text-xs">MIT License</Text>
+              <Text className="text-fg-secondary text-xs">
+                Full-Stack Developer
+              </Text>
             </View>
           </View>
 
           <View className="flex-row">
             <TouchableOpacity
-              onPress={() => Linking.openURL('https://github.com/jahidul2004')}
-              style={styles.linkPill}
-            >
-              <Feather name="code" size={15} color="#8B9DFF" />
-            </TouchableOpacity>
-            <TouchableOpacity
               onPress={() =>
-                Linking.openURL('https://jahidulislamjihad.vercel.app')
+                Linking.openURL('https://github.com/islamjahiduljihad')
               }
               style={[styles.linkPill, { marginLeft: 8 }]}
             >
@@ -189,6 +186,10 @@ export default function SettingsScreen() {
             </TouchableOpacity>
           </View>
         </GlassCard>
+
+        <Text className="text-center mt-4 text-fg-muted text-xs font-bold uppercase tracking-wider mb-2 ml-1">
+          Dialora V1.0
+        </Text>
       </ScrollView>
     </SafeAreaView>
   );
